@@ -1,0 +1,33 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "lldb",
+      "request": "launch",
+      "name": "Debug blankgpt",
+      "cargo": {
+        "args": ["build", "--bin=blankgpt", "--package=blankgpt"],
+        "filter": {
+          "name": "blankgpt",
+          "kind": "bin"
+        }
+      },
+      "args": [],
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "type": "lldb",
+      "request": "launch",
+      "name": "Debug tokenizer",
+      "cargo": {
+        "args": ["test", "--no-run", "--test=tokenizer", "--package=blankgpt"],
+        "filter": {
+          "name": "tokenizer",
+          "kind": "test"
+        }
+      },
+      "args": [],
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
