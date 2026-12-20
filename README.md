@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/giuliom/blankgpt/actions/workflows/ci.yml/badge.svg)](https://github.com/giuliom/blankgpt/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![MSRV](https://img.shields.io/badge/MSRV-1.85-orange.svg)](Cargo.toml)
+[![MSRV](https://img.shields.io/badge/MSRV-1.99.1-orange.svg)](Cargo.toml)
 
 A learning experiment LLM: a large language model built from scratch in Rust, one component at a time.
 
@@ -28,7 +28,7 @@ Early stage. The build, test and CI tooling is in place, and the character-level
 
 ## Getting started
 
-You need Rust 1.85 or newer, installed with [rustup](https://rustup.rs).
+You need Rust 1.99.1 or newer, installed with [rustup](https://rustup.rs).
 
 ```sh
 git clone https://github.com/giuliom/blankgpt.git
@@ -55,7 +55,7 @@ cargo test --all-features
 RUSTDOCFLAGS="-D warnings" cargo doc --no-deps --document-private-items
 ```
 
-CI also runs the tests on Linux, macOS and Windows, and checks that the project builds with the minimum supported Rust version (MSRV), 1.85.
+CI also runs the tests on Linux, macOS and Windows, and checks that the project builds with the minimum supported Rust version (MSRV), 1.99.1.
 
 ### VS Code
 
