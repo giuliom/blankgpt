@@ -13,7 +13,13 @@
         }
       },
       "args": [],
-      "cwd": "${workspaceFolder}"
+      "cwd": "${workspaceFolder}",
+      // CodeLLDB may not find Apple's debugserver by itself, so say where it is.
+      "osx": {
+        "initCommands": [
+          "script import os; os.environ.setdefault('LLDB_DEBUGSERVER_PATH', '/Library/Developer/CommandLineTools/Library/PrivateFrameworks/LLDB.framework/Versions/A/Resources/debugserver')"
+        ]
+      }
     },
     {
       "type": "lldb",
@@ -27,7 +33,13 @@
         }
       },
       "args": [],
-      "cwd": "${workspaceFolder}"
+      "cwd": "${workspaceFolder}",
+      // CodeLLDB may not find Apple's debugserver by itself, so say where it is.
+      "osx": {
+        "initCommands": [
+          "script import os; os.environ.setdefault('LLDB_DEBUGSERVER_PATH', '/Library/Developer/CommandLineTools/Library/PrivateFrameworks/LLDB.framework/Versions/A/Resources/debugserver')"
+        ]
+      }
     }
   ]
 }

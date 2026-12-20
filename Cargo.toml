@@ -2,7 +2,7 @@
 name = "blankgpt"
 version = "0.1.0"
 edition = "2024"
-rust-version = "1.85"
+rust-version = "1.99.1"
 description = "A learning experiment: building a large language model from scratch in Rust."
 repository = "https://github.com/giuliom/blankgpt"
 license = "MIT"

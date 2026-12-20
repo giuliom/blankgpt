@@ -2,4 +2,4 @@
 
 pub mod tokenizer;
 
-pub use tokenizer::{CharTokenizer, TokenId};
+pub use tokenizer::{BpeTokenizer, TokenId};
